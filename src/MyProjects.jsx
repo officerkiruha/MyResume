@@ -28,16 +28,22 @@ function MyProjects({ lang }) {
 
                         <div className="project-links">
                             {project.github && (
-                                <a href={project.github} target="_blank" rel="noreferrer">
+                                <a className="btn-github" href={project.github} target="_blank" rel="noreferrer">
                                     {linkTexts.github}
                                 </a>
                             )}
+                            {project.privateRepo && (
+                                <span className="btn-private">{linkTexts.privateRepo}</span>
+                            )}
                             {project.live && (
-                                <a href={project.live} target="_blank" rel="noreferrer">
+                                <a className="btn-live" href={project.live} target="_blank" rel="noreferrer">
                                     {linkTexts.live}
                                 </a>
                             )}
                         </div>
+                        {project.live && project.wakes && (
+                            <p className="project-note">{linkTexts.wakeNote}</p>
+                        )}
                     </div>
                 ))}
             </div>
