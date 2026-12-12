@@ -19,3 +19,6 @@ Thumbs.db
 
 # Environment variables
 .env
+# Local CV builder and both CV versions (officer version must stay private).
+# The site gets the civilian PDF copied into public/ by cv/build.mjs.
+cv/

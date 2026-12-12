@@ -7,11 +7,11 @@ function ShowProfile({ lang }) {
 
     return (
         <div className="profile-wrapper">
-            <p>{t.p1}</p>
-            <br />
-            <p>{t.p2}</p>
-            <br />
-            <p>{t.p3}</p>
+            <div className="profile-text">
+                <p className="profile-lead">{t.p1}</p>
+                <p>{t.p2}</p>
+                <p>{t.p3}</p>
+            </div>
         </div>
     );
 }
